@@ -1,3 +1,15 @@
+---
+title: VAD Speaker Diarization
+emoji: 🎙️
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+sdk_version: 5.49.1
+app_file: app.py
+pinned: false
+license: mit
+---
+
 # 🎙️ Real-Time VAD + Speaker Diarization System
 
 Production-ready system for **Voice Activity Detection (VAD)** and **Speaker Diarization** with real-time performance and state-of-the-art accuracy.
@@ -11,6 +23,9 @@ Production-ready system for **Voice Activity Detection (VAD)** and **Speaker Dia
 - **Real-Time VAD**: <100ms latency using Silero VAD (40MB model)
 - **Speaker Diarization**: State-of-the-art accuracy with Pyannote.audio 3.1/4.0+
 - **Interactive Demo**: Beautiful Gradio web interface with visualizations
+- **🎤 Live Recording**: Record audio directly in the browser with microphone
+- **👥 Custom Speaker Names**: Replace generic labels with real names (e.g., "Alice", "Bob")
+- **📥 Audio Download**: Download processed recordings with results
 - **Production Ready**: Fully containerized with Docker
 - **GPU Accelerated**: CUDA 12.1+ support for faster processing
 - **Multiple Formats**: Export results as JSON, RTTM, or text
@@ -89,6 +104,25 @@ Then open http://localhost:7860 in your browser.
 ```bash
 ./run_app.sh
 ```
+
+### 🎤 New Features
+
+**Live Audio Recording:**
+- Click the "🎤 Record Live" tab in the interface
+- Record audio directly from your microphone
+- Automatic processing when recording stops
+- Download your recording with results
+
+**Custom Speaker Names:**
+- Open "⚙️ Advanced Settings"
+- Add speaker name mappings:
+  ```
+  SPEAKER_00: Alice
+  SPEAKER_01: Bob
+  ```
+- See custom names in all outputs and visualizations!
+
+For detailed feature documentation, see [FEATURES.md](FEATURES.md)
 
 **Command Line Usage:**
 ```python
